@@ -35,7 +35,7 @@ STATE_FILE = 'last_ids.json'
 # ==========================================
 # מזהי תיקיות בגוגל דרייב
 # ==========================================
-DRIVE_FOLDER_BACKUP = "15NzvBcWNwF5d8lv9DHlMldHW5RJOGTlr"
+DRIVE_FOLDER_BACKUP = "1oBoJlaya6owRY-DFO517u_79Tk59pJhK"
 DRIVE_FOLDER_LARGE = "1AwO8vkFtvbNbagaTCZhHpKLl4yHebggz"
 
 # ==========================================
